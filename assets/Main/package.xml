@@ -65,6 +65,8 @@
     <component id="ri2um23" name="TextItem.xml" path="/Windows/ContentRelated/ContentIDWin/"/>
     <component id="100kbm24" name="Tag.xml" path="/Comps/"/>
     <component id="nadcbm25" name="ContentButton.xml" path="/Windows/ContentRelated/ContentBrowserWin/"/>
+    <component id="8q19bm26" name="PopupCont.xml" path="/Windows/PopupWin/"/>
+    <component id="8q19bm27" name="PopupWin.xml" path="/Windows/PopupWin/" exported="true"/>
   </resources>
   <publish name="" genCode="true"/>
 </packageDescription>

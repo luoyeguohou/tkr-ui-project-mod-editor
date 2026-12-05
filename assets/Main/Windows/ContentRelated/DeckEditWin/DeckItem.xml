@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<component size="1507,121">
+<component size="1507,180">
   <displayList>
-    <graph id="n5_g5ao" name="n5" xy="0,0" size="1507,121" type="rect"/>
+    <graph id="n5_g5ao" name="n5" xy="0,0" size="1507,180" type="rect"/>
     <graph id="n9_g5ao" name="n9" xy="1123,11" size="187,100" type="rect" fillColor="#ffcccccc"/>
     <text id="n10_g5ao" name="txtAmount" xy="1138,23" size="157,71" fontSize="38" vAlign="middle" vars="true" autoSize="none" singleLine="true" text="" input="true" prompt="num......"/>
     <component id="n11_g5ao" name="btnRemove" src="rvrn2" fileName="Comps/NormalButton.xml" xy="1347,18" size="124,76">
@@ -19,5 +19,8 @@
     <text id="n17_g5ao" name="n17" xy="364,33" size="110,66" fontSize="38" autoSize="shrink" text="花色"/>
     <text id="n18_g5ao" name="n18" xy="677,28" size="110,66" fontSize="38" autoSize="shrink" text="卡牌"/>
     <text id="n19_g5ao" name="n19" xy="983,29" size="135,66" fontSize="38" autoSize="shrink" text="多少张"/>
+    <text id="n20_weight" name="weightLabel" xy="20,128" size="470,44" fontSize="28" color="#000000" text="奖励权重（留空沿用数量）"/>
+    <graph id="n21_weight" name="weightBackground" xy="510,126" size="250,44" type="rect" lineSize="0" fillColor="#ffcccccc"/>
+    <text id="n22_weight" name="txtWeight" xy="520,126" size="230,44" fontSize="28" color="#000000" singleLine="true" input="true" prompt="默认使用数量" restrict="[0-9]*"/>
   </displayList>
 </component>

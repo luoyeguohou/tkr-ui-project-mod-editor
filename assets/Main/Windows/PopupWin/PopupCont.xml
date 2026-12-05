@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1920,1080">
+  <displayList>
+    <graph id="n0_g5ao" name="n0" xy="138,104" size="1643,871" type="rect" fillColor="#ffcccccc"/>
+    <component id="n1_g5ao" name="btnConfirm" src="rvrn2" fileName="Comps/NormalButton.xml" xy="514,693">
+      <Button title="确认"/>
+    </component>
+    <text id="n4_g5ao" name="txtCont" xy="444,231" size="958,276" fontSize="38" align="center" vAlign="middle" autoSize="none" text="Mod id"/>
+    <component id="n25_8q19" name="btnCancel" src="rvrn2" fileName="Comps/NormalButton.xml" xy="1142,695">
+      <Button title="取消"/>
+    </component>
+  </displayList>
+</component>

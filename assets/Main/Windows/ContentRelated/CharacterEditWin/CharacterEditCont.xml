@@ -19,10 +19,10 @@
     <text id="n23_ee8s" name="txtID" xy="593,83" size="398,71" fontSize="38" vAlign="middle" vars="true" autoSize="shrink" singleLine="true" text="" input="true" prompt="输入 id......"/>
     <component id="n24_q90d" name="btnEnabled" src="ee8s1e" fileName="Comps/YesOrNoBox.xml" xy="1494,79"/>
     <text id="n25_q90d" name="n215" xy="1324,83" size="153,71" fontSize="38" vAlign="middle" vars="true" autoSize="shrink" singleLine="true" text="启用："/>
-    <component id="n27_l8mu" name="comboStartingDeck" src="g5aoe" fileName="Comps/ComboBox1.xml" xy="366,495" size="362,73">
+    <component id="n27_l8mu" name="comboStartingDeck" visible="false" src="g5aoe" fileName="Comps/ComboBox1.xml" xy="366,495" size="362,73">
       <ComboBox visibleItemCount="10"/>
     </component>
-    <text id="n29_l8mu" name="n204" xy="113,490" size="237,71" fontSize="38" vAlign="middle" vars="true" autoSize="shrink" singleLine="true" text="初始牌库："/>
+    <text id="n29_l8mu" name="n204" visible="false" xy="113,490" size="237,71" fontSize="38" vAlign="middle" vars="true" autoSize="shrink" singleLine="true" text="初始牌库："/>
     <text id="n30_l8mu" name="n203" xy="863,545" size="237,71" fontSize="38" vAlign="middle" vars="true" autoSize="shrink" singleLine="true" text="技能奖励池子："/>
     <text id="n31_l8mu" name="n205" xy="829,211" size="237,71" fontSize="38" vAlign="middle" vars="true" autoSize="shrink" singleLine="true" text="卡牌奖励池子："/>
     <list id="n32_l8mu" name="lstCardPools" xy="1105,216" size="678,300" overflow="scroll" defaultItem="ui://ovrc43jo130mm21"/>
